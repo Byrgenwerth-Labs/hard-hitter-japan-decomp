@@ -1,0 +1,76 @@
+; RenderWare VU1 immediate 2D draw (vu1nfim2dll). The linked ELF references this export in
+; dispatchModel2DNoFog. Role inferred from symbols. No direct sender found in src/.
+;
+; .vutext +0x05720..+0x05880  (352 bytes)
+; EE addresses are bytes. MPG and branch addresses count instruction pairs.
+; Inside MPG, _$name is the EE label and name is the VU branch target.
+
+vu1nfim2dll:
+    DMAret 21
+    VIFNOP
+
+    ; .DVP.overlay..0x0.412131731.6.0
+    MPG 0x000, 41
+
+_$process:                                        ; VU 0x000
+process:
+    NOP                                       IADDIU VI14, VI00, 4080
+
+_$processTris:                                    ; VU 0x001
+processTris:
+    NOP                                       XTOP VI10
+    NOP                                       XITOP VI12
+    NOP                                       IADDIU VI11, VI10, 192
+    NOP                                       IBEQ VI12, VI00, dispatchNOT
+    NOP                                       ISW.w VI11, 1023(VI00)
+    NOP                                       LQ.xyzw VF28, 1019(VI00)
+    NOP                                       LQ.xy VF29, 1017(VI00)
+    NOP                                       LQ.yzw VF31, 1018(VI00)
+    NOP                                       IADDIU VI13, VI00, 2
+    NOP                                       MFIR.x VF31, VI13
+
+_$transform:                                      ; VU 0x00b
+transform:
+    NOP                                       LQ.xyz VF15, 1(VI10)
+    NOP                                       LQ.xyz VF16, 5(VI10)
+    NOP                                       LQ.xyzw VF08, 0(VI10)
+    NOP                                       LQ.xyzw VF09, 4(VI10)
+    MULz.xy VF15, VF15, VF15z                 LQ.xyzw VF22, 2(VI10)
+    MULz.xy VF16, VF16, VF16z                 LQ.xyzw VF23, 6(VI10)
+    ADD.xy VF08, VF08, VF29                   ISUBIU VI12, VI12, 1
+    ADD.xy VF09, VF09, VF29                   IADDIU VI10, VI10, 8
+    MUL.xyzw VF22, VF22, VF28                 MFIR.w VF08, VI14
+    MUL.xyzw VF23, VF23, VF28                 MFIR.w VF09, VI14
+    FTOI4.xyz VF08, VF08                      SQ.xyzw VF31, 0(VI11)
+    FTOI4.xyz VF09, VF09                      SQ.xyz VF15, 1(VI11)
+    FTOI0.xyzw VF22, VF22                     SQ.xyz VF16, 4(VI11)
+    FTOI0.xyzw VF23, VF23                     NOP
+    NOP                                       SQ.xyzw VF08, 3(VI11)
+    NOP                                       SQ.xyzw VF09, 6(VI11)
+    NOP                                       SQ.xyzw VF22, 2(VI11)
+    NOP                                       SQ.xyzw VF23, 5(VI11)
+    NOP                                       IADDIU VI11, VI11, 7
+
+_$nextTriangle:                                   ; VU 0x01e
+nextTriangle:
+    NOP                                       IBGTZ VI12, transform
+    NOP                                       NOP
+
+_$dispatch:                                       ; VU 0x020
+dispatch:
+    NOP                                       IADDIU VI01, VI00, 16384
+    NOP                                       IADD VI01, VI01, VI01
+    NOP                                       ISWR.x VI01, (VI11)
+    NOP                                       ILW.w VI13, 1023(VI00)
+    NOP                                       XGKICK VI13
+
+_$dispatchNOT:                                    ; VU 0x025
+dispatchNOT:
+    NOP[E]                                    NOP
+    NOP                                       NOP
+    NOP                                       B processTris
+    NOP                                       NOP
+    .EndMPG
+    VIFNOP
+    VIFNOP
+    .EndDmaData

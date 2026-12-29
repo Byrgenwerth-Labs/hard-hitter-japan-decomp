@@ -1,0 +1,22 @@
+; RenderWare VU1 skin transform (rpskinnulltransform). The linked ELF references this export
+; in rpSkinMBPluginAttach. Role inferred from symbols. No direct sender found in src/.
+;
+; .vutext +0x06b70..+0x06ba0  (48 bytes)
+; EE addresses are bytes. MPG and branch addresses count instruction pairs.
+; Inside MPG, _$name is the EE label and name is the VU branch target.
+
+rpskinnulltransform:
+    DMAret 2
+    VIFNOP
+
+    ; .DVP.overlay..0x0.913027.7.0
+    MPG 0x000, 4
+
+_$loop:                                           ; VU 0x000
+loop:
+    NOP[E]                                    NOP
+    NOP                                       NOP
+    NOP                                       B loop
+    NOP                                       NOP
+    .EndMPG
+    .EndDmaData
