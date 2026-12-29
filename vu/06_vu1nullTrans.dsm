@@ -1,0 +1,22 @@
+; RenderWare VU1 null transform (vu1nullTrans). The linked ELF references this export in
+; skyVU1Transforms. Role inferred from symbols. No direct sender found in src/.
+;
+; .vutext +0x05a10..+0x05a40  (48 bytes)
+; EE addresses are bytes. MPG and branch addresses count instruction pairs.
+; Inside MPG, _$name is the EE label and name is the VU branch target.
+
+vu1nullTrans:
+    DMAret 2
+    VIFNOP
+
+    ; .DVP.overlay..0x0.206163587.7.0
+    MPG 0x000, 4
+
+_$loop:                                           ; VU 0x000
+loop:
+    NOP[E]                                    NOP
+    NOP                                       NOP
+    NOP                                       B loop
+    NOP                                       NOP
+    .EndMPG
+    .EndDmaData
