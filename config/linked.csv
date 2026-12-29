@@ -1,0 +1,78 @@
+file,bytes,linked,why
+ai/ai_bs.c,27456,yes,
+ai/ai_bsdb.c,23492,yes,
+ai/ai_cmn.c,11108,yes,
+ai/ai_em.c,140,yes,
+ai/ai_main.c,7808,yes,
+ai/ai_mv.c,6184,yes,
+ai/ai_mvdb.c,10588,yes,
+ai/ai_nt.c,6504,yes,
+ai/ai_ntdb.c,8092,yes,
+ai/ai_rn.c,1276,no,.sdata: its place is not known
+ai/ai_rt.c,25372,yes,
+ai/ai_rtdb.c,22764,yes,
+ai/ai_sv.c,19872,no,.data: overlaps another file; .text: 35 of 4978 words differ
+anm/exanim.c,1664,yes,
+anm/rhsknanm.c,10316,no,.data: overlaps another file
+anm/rhsknfrm.c,964,yes,
+anm/sanmcomp.c,4348,yes,
+anm/sanmdata.c,608,yes,
+anm/skinanim.c,2316,yes,
+ball/ball.c,6908,yes,
+calg/calg.c,6620,yes,
+cam/cam.c,4780,yes,
+cdrom/cdrom.c,12480,yes,
+compress/decode.c,3216,yes,
+cort/cort.c,1476,yes,
+dbg/dbg.c,400,yes,
+dbg/dbg_font.c,2368,yes,
+dsound/dsound.c,2784,yes,
+game/game.c,31560,yes,
+game/game_anm.c,52628,no,.sdata: overlaps another file; .text: 20 of 13194 words differ
+game/game_cam.c,40292,no,.data: overlaps another file; .sdata: overlaps another file; .text: 1 of 10108 words differ
+game/game_cs.c,9752,no,.bss: overlaps another file; .data: overlaps another file
+game/game_drw.c,64132,no,.bss: overlaps another file; .sdata: 1 of 275 words differ; .text: 1 of 16069 words differ
+game/game_emt.c,5076,yes,
+game/game_lcl.c,88200,yes,
+game/game_mc.c,28480,yes,
+game/game_mnu.c,33836,yes,
+game/game_nrt.c,7556,yes,
+game/game_snd.c,8316,yes,
+game/game_spr.c,58572,yes,
+game/game_tbl.c,1984,yes,
+ipt/ipt.c,6144,no,.text: 2 of 1543 words differ
+layobj/layobj.c,3392,yes,
+layobj/layobjsp.c,4252,yes,
+lgt/lgt.c,3244,yes,
+magmtx/magmtx.c,2436,yes,
+magvec/magvec.c,4356,yes,
+main/main.c,2712,no,.text: 5 of 681 words differ
+mem/mem.c,11976,no,.sbss: overlaps another file
+memcard/mcmain.c,21744,no,.bss: overlaps another file; .data: 4 of 67 words differ; .sbss: overlaps another file; .sdata: overlaps another file; .text: 87 of 5449 words differ
+movie/audiodec.c,3084,yes,
+movie/disp.c,1224,no,.text: 147 of 311 words differ
+movie/movmain.c,7060,no,.sdata: overlaps another file
+movie/read.c,1332,yes,
+movie/strfile.c,560,yes,
+movie/vibuf.c,7884,no,.text: 46 of 1985 words differ
+movie/videodec.c,3008,yes,
+movie/vobuf.c,1048,yes,
+panm/panm.c,12804,yes,
+plyr/plyr.c,6812,yes,
+plyr/plyr_dat.c,204,yes,
+rnd/rnd.c,448,yes,
+rnd/rnd2.c,1124,yes,
+rwutl/rwutl.c,940,yes,
+score/score.c,3720,yes,
+sound/delay.c,820,yes,
+sound/iop.c,1416,no,.text: 12 of 356 words differ
+sound/remote.c,1824,yes,
+sound/sound.c,4252,no,.text: 50 of 1072 words differ
+sound/vag.c,4764,yes,
+spr/spr_main.c,7664,yes,
+tex/tex.c,8600,yes,
+tim2/tim2.c,13136,yes,
+timer/timer.c,964,yes,
+tsk/tsk.c,2680,yes,
+utl/utl.c,23468,yes,
+utl/utl_si.c,3548,yes,
