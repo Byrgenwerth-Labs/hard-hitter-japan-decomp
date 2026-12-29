@@ -1,4 +1,33 @@
-# Hard Hitter (Japan) decompilation
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/banner-dark.svg">
+  <img src="docs/readme/banner-light.svg" alt="Hard Hitter. Japan, 2001. The first serve. With the share of its functions and code matched so far." width="100%">
+</picture>
+
+<div align="center">
+
+*A byte-matching decompilation of Hard Hitter (Japan)*<br>
+*(PlayStation 2): C that the original compiler turns back*<br>
+*into the game's own instructions, function by function.*
+
+</div>
+
+<div align="center">
+
+<sub>[status](docs/status.svg) &nbsp;·&nbsp; [what the code revealed](NOTES.md) &nbsp;·&nbsp; [which C gives which code](docs/idioms.md) &nbsp;·&nbsp; [the source rules](AGENTS.md)</sub>
+
+</div>
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-how-it-works-dark.svg">
+  <img src="docs/readme/heading-how-it-works-light.svg" alt="How it works" width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/how-it-works-dark.svg">
+  <img src="docs/readme/how-it-works-light.svg" alt="The source in src/ is compiled again with the original compiler and options, and compared with the original, function by function." width="100%">
+</picture>
 
 A byte-matching decompilation of **Hard Hitter (Japan)**, PlayStation 2, SLPS-20098, May 2001.
 The first game of the series.
@@ -8,10 +37,12 @@ The disc shipped unoptimised and with its debug info, so types, names and source
 
 NOTES.md says how the game differs from its relatives and what its code revealed.
 
-No executable, picture, sound or other file from a disc is in this repository, and neither is a compiler. You need your own copy of the
-game. This is an unofficial project, not connected with the game's developer or publishers.
+<a id="setup"></a>
 
-## Setup
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-setup-dark.svg">
+  <img src="docs/readme/heading-setup-light.svg" alt="Setup" width="100%">
+</picture>
 
 1. Put your disc's `SLPS_200.98` in `orig/`. SHA-1: `6c3eab51b52ee5179e27fda17185a4ccb95551d3`
 2. Get `ee-gcc2.9-991111-01` from [decompme/compilers](https://github.com/decompme/compilers), in a folder of that name
@@ -22,7 +53,12 @@ game. This is an unofficial project, not connected with the game's developer or 
 
 You need Python 3.9 or later. `pip install capstone` adds instruction text to the listings.
 
-## Commands
+<a id="commands"></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/readme/heading-working-dark.svg">
+  <img src="docs/readme/heading-working-light.svg" alt="Commands" width="100%">
+</picture>
 
 Run them from the top of the repository. On Windows, put `wsl.exe -e` in front of the C tools (those in `build/bin/`).
 
@@ -36,7 +72,21 @@ build/bin/near NAME                  similar functions
 build/bin/rules                      check src/ against the source rules
 ```
 
-## Compiler
+<table>
+<tr>
+<td>
+<details>
+<summary><b>The progress map</b></summary>
+
+<img src="docs/status.svg" alt="Progress map" width="780">
+
+<sub>Left: every function in address order; green is matched, yellow-green is open. Right: every source file, sized by its functions, filled from the bottom with its matched share. `python tools/status_chart.py` redraws it from `config/functions.csv` and `notes/open/`.</sub>
+
+<!-- status:figures -->1,478 of 1,478 functions matched (100%), 846,932 of 846,932 bytes (100%).
+
+</details>
+<details>
+<summary><b>Compiler</b></summary>
 
 | | |
 |---|---|
@@ -49,7 +99,9 @@ build/bin/rules                      check src/ against the source rules
 This compiler keeps every jump, test and unreachable statement, so the comparison proves those, too. docs/idioms.md, "GCC 2.9", says which C gives which
 instructions.
 
-## Layout
+</details>
+<details>
+<summary><b>Layout</b></summary>
 
 | Path | |
 |---|---|
@@ -61,20 +113,39 @@ instructions.
 | `docs/idioms.md` | which C gives which instructions with these compilers |
 | `AGENTS.md` | the source rules |
 
-## Open
+</details>
+<details>
+<summary><b>Open</b></summary>
 
 - Some comments were carried over from the source of Hard Hitter 2 and haven't been checked against this older game. 632 functions differ from that game's, so a comment there may be wrong. The code isn't affected.
 - The game was never run for this project. What the comments say about screens and rules comes from reading the code.
 - There is no link step: functions are compared one by one, and no complete executable is built.
 - RenderWare, Sony's libraries and the C library are not part of the functions counted here.
 
-## Related releases
+</details>
+<details>
+<summary><b>Related releases</b></summary>
 
 | Release | Repository |
 |---|---|
-| Hard Hitter Tennis, USA (SLUS-20568) | [hard-hitter-tennis-decomp](https://github.com/lemiur/hard-hitter-tennis-decomp) |
+| Hard Hitter Tennis, USA (SLUS-20568) | [hard-hitter-tennis-decomp](https://github.com/Byrgenwerth-Labs/hard-hitter-tennis-decomp) |
 | Hard Hitter, Japan (SLPS-20098) | this one |
-| Hard Hitter 2, Japan (SLPS-20173) | [hard-hitter-2-japan-decomp](https://github.com/lemiur/hard-hitter-2-japan-decomp) |
-| Centre Court - Hard Hitter, Europe (SLES-50636) | [centre-court-hard-hitter-decomp](https://github.com/lemiur/centre-court-hard-hitter-decomp) |
-| Hard Hitter 2, Europe (SLES-51057) | [hard-hitter-2-europe-decomp](https://github.com/lemiur/hard-hitter-2-europe-decomp) |
-| European Tennis Pro, Europe (SLES-51813) | [european-tennis-pro-decomp](https://github.com/lemiur/european-tennis-pro-decomp) |
+| Hard Hitter 2, Japan (SLPS-20173) | [hard-hitter-2-japan-decomp](https://github.com/Byrgenwerth-Labs/hard-hitter-2-japan-decomp) |
+| Centre Court - Hard Hitter, Europe (SLES-50636) | [centre-court-hard-hitter-decomp](https://github.com/Byrgenwerth-Labs/centre-court-hard-hitter-decomp) |
+| Hard Hitter 2, Europe (SLES-51057) | [hard-hitter-2-europe-decomp](https://github.com/Byrgenwerth-Labs/hard-hitter-2-europe-decomp) |
+| European Tennis Pro, Europe (SLES-51813) | [european-tennis-pro-decomp](https://github.com/Byrgenwerth-Labs/european-tennis-pro-decomp) |
+
+</details>
+<details>
+<summary><b>Disclaimer</b></summary>
+
+No executable, picture, sound or other file from a disc is in this repository, and neither is a compiler. You need your own copy of the
+game. This is an unofficial project, not connected with the game's developer or publishers.
+
+Rights holders who have a concern about this repository can write to the e-mail address on
+[the organization's GitHub profile](https://github.com/Byrgenwerth-Labs).
+
+</details>
+</td>
+</tr>
+</table>
