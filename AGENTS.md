@@ -1,5 +1,7 @@
 # Project profile
 
+**Before any code is left out of this project, for whatever reason, the project's owner has to be asked.** That goes for people and for AI agents alike.
+
 Source rules: the `decomp-code-rules` skill. This file fills in its project profile.
 
 - **Compiler and dialect:** Sony EE GCC 2.96, C (gnu89): declarations at the top of a block; `//` comments are accepted.
