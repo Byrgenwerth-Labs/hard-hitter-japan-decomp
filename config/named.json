@@ -418,7 +418,6 @@
       "named/shared/sony/02/libc/memcpy.c",
       "named/shared/sony/02/libgraph/sync/graphdev.c",
       "named/shared/sony/02/libkernl/klib.c",
-      "named/shared/sony/02/libkernl/sifcmd.c",
       "named/shared/sony/02/libkernl/thread.c"
     ],
     "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
@@ -434,7 +433,6 @@
       "named/shared/sony/03/libc/memmove.c",
       "named/shared/sony/03/libdev/devvu0.c",
       "named/shared/sony/03/libkernl/eeloadfile.c",
-      "named/shared/sony/03/libkernl/iopheap.c",
       "named/shared/sony/03/libmpeg/pack.c"
     ],
     "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
@@ -574,6 +572,256 @@
     "cflags": "-O2 -G0",
     "include": [
       "named/shared/sony/12/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/png/tool/png/lpng105/png.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngerror.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngget.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngmem.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngread.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngrio.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngrtran.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngrutil.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngset.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngtrans.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngwio.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngwrite.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngwtran.c",
+      "named/shared/renderware/png/tool/png/lpng105/pngwutil.c",
+      "named/shared/renderware/png/tool/png/zlib113/adler32.c",
+      "named/shared/renderware/png/tool/png/zlib113/crc32.c",
+      "named/shared/renderware/png/tool/png/zlib113/deflate.c",
+      "named/shared/renderware/png/tool/png/zlib113/infblock.c",
+      "named/shared/renderware/png/tool/png/zlib113/infcodes.c",
+      "named/shared/renderware/png/tool/png/zlib113/inffast.c",
+      "named/shared/renderware/png/tool/png/zlib113/inflate.c",
+      "named/shared/renderware/png/tool/png/zlib113/inftrees.c",
+      "named/shared/renderware/png/tool/png/zlib113/infutil.c",
+      "named/shared/renderware/png/tool/png/zlib113/trees.c",
+      "named/shared/renderware/png/tool/png/zlib113/zutil.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2 -malign-loops=3 -DNO_ERRNO_H -DPNG_USER_MEM_SUPPORTED -DPNG_NO_STDIO -DPNG_PROGRESSIVE_READ_NOT_SUPPORTED -DPNG_NO_WRITE_tIME",
+    "include": [
+      "named/shared/renderware/png/include",
+      "named/shared/renderware/png/tool/png/lpng105",
+      "named/shared/renderware/png/tool/png/zlib113"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/00/plugin/skinp2/matblend.c",
+      "named/shared/renderware/00/plugin/skinp2/rpskin.c",
+      "named/shared/renderware/00/tool/charse/rtcharse.c",
+      "named/shared/renderware/00/tool/png/rtpng.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/00/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/01/src/babbox.c",
+      "named/shared/renderware/01/src/babinary.c",
+      "named/shared/renderware/01/src/babinfrm.c",
+      "named/shared/renderware/01/src/babintex.c",
+      "named/shared/renderware/01/src/bacamera.c",
+      "named/shared/renderware/01/src/bacolor.c",
+      "named/shared/renderware/01/src/badevice.c",
+      "named/shared/renderware/01/src/baerr.c",
+      "named/shared/renderware/01/src/baframe.c",
+      "named/shared/renderware/01/src/bafsys.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/01/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/02/src/baimage.c",
+      "named/shared/renderware/02/src/baimform.c",
+      "named/shared/renderware/02/src/baimmedi.c",
+      "named/shared/renderware/02/src/baimras.c",
+      "named/shared/renderware/02/src/bamatrix.c",
+      "named/shared/renderware/02/src/bamemory.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/02/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/03/os/sky/osintf.c",
+      "named/shared/renderware/03/src/baraster.c",
+      "named/shared/renderware/03/src/baresamp.c",
+      "named/shared/renderware/03/src/baresour.c",
+      "named/shared/renderware/03/src/bastream.c",
+      "named/shared/renderware/03/src/basync.c",
+      "named/shared/renderware/03/src/batextur.c",
+      "named/shared/renderware/03/src/batkbin.c",
+      "named/shared/renderware/03/src/batkreg.c",
+      "named/shared/renderware/03/src/batypehf.c",
+      "named/shared/renderware/03/src/bavector.c",
+      "named/shared/renderware/03/src/rwstring.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/03/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/04/world/baclump.c",
+      "named/shared/renderware/04/world/bageomet.c",
+      "named/shared/renderware/04/world/balight.c",
+      "named/shared/renderware/04/world/bamateri.c",
+      "named/shared/renderware/04/world/bamatlst.c",
+      "named/shared/renderware/04/world/bamesh.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/04/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/05/world/babinwor.c",
+      "named/shared/renderware/05/world/bameshop.c",
+      "named/shared/renderware/05/world/basector.c",
+      "named/shared/renderware/05/world/baworld.c",
+      "named/shared/renderware/05/world/baworobj.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/05/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/06/src/pipe/p2/baim3d.c",
+      "named/shared/renderware/06/src/pipe/p2/bapipe.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeClipLine.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeClipTriangle.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeCullTriangle.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeImmInstance.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeImmMangleLineIndices.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeImmMangleTriangleIndices.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeImmRenderSetup.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeImmStash.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeSubmitLine.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeSubmitTriangle.c",
+      "named/shared/renderware/06/src/pipe/p2/nodeTransform.c",
+      "named/shared/renderware/06/src/pipe/p2/sky2/im3dpipe.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/06/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/07/src/pipe/p2/p2altmdl.c",
+      "named/shared/renderware/07/src/pipe/p2/p2clpcom.c",
+      "named/shared/renderware/07/src/pipe/p2/p2core.c",
+      "named/shared/renderware/07/src/pipe/p2/p2define.c",
+      "named/shared/renderware/07/src/pipe/p2/p2dep.c",
+      "named/shared/renderware/07/src/pipe/p2/p2heap.c",
+      "named/shared/renderware/07/src/pipe/p2/p2renderstate.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/07/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/08/world/pipe/p2/bapipew.c",
+      "named/shared/renderware/08/world/pipe/p2/nodeAtomicEnumerateLights.c",
+      "named/shared/renderware/08/world/pipe/p2/nodeAtomicInstance.c",
+      "named/shared/renderware/08/world/pipe/p2/nodeLight.c",
+      "named/shared/renderware/08/world/pipe/p2/nodeMaterialScatter.c",
+      "named/shared/renderware/08/world/pipe/p2/nodePostLight.c",
+      "named/shared/renderware/08/world/pipe/p2/nodePreLight.c",
+      "named/shared/renderware/08/world/pipe/p2/nodeWorldSectorEnumerateLights.c",
+      "named/shared/renderware/08/world/pipe/p2/nodeWorldSectorInstance.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/fastim3d.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/matputil.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/native.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/nodePS2Manager.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/nodePS2MatBridge.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/nodePS2MatInstance.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/nodePS2ObjAllInOne.c",
+      "named/shared/renderware/08/world/pipe/p2/sky2/wrldpipe.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/08/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/09/driver/sky2/badma.c",
+      "named/shared/renderware/09/driver/sky2/basky.c",
+      "named/shared/renderware/09/driver/sky2/baskytran.c",
+      "named/shared/renderware/09/driver/sky2/dmaalloc.c",
+      "named/shared/renderware/09/driver/sky2/skyblit.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/09/include"
+    ]
+  },
+  {
+    "files": [
+      "named/shared/renderware/10/driver/common/imrascnv.c",
+      "named/shared/renderware/10/driver/common/palquant.c",
+      "named/shared/renderware/10/driver/sky2/skyconv.c",
+      "named/shared/renderware/10/driver/sky2/skyinst.c",
+      "named/shared/renderware/10/driver/sky2/texcache.c"
+    ],
+    "cpp": "ee-gcc2.9-991111/bin/ee-gcc",
+    "cc1": "ee-gcc2.95.2-273a/lib/gcc-lib/ee/2.95.2/cc1.exe",
+    "as": "ee-gcc2.9-991111/ee/bin/as",
+    "cflags": "-O3 -G8 -freduce-all-givs -fmove-all-movables -funroll-loops -fstrict-aliasing -ffast-math -malign-functions=2",
+    "include": [
+      "named/shared/renderware/10/include"
     ]
   }
 ]
