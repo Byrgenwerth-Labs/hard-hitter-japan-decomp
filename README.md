@@ -84,7 +84,7 @@ build/bin/rules                      check src/ against the source rules
 
 <!-- status:figures -->1,478 of 1,478 functions matched (100%), 846,932 of 846,932 bytes (100%).
 
-<!-- whole:figures -->With the libraries that the program contains: 2,041 of 3,889 functions (52.48%), 943,904 of 1,531,864 bytes (61.62%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/hard-hitter-japan-decomp) shows these.
+<!-- whole:figures -->With the libraries that the program contains: 2,100 of 3,889 functions (54.00%), 969,728 of 1,531,824 bytes (63.31%). [ByteMatch](https://bytematch.dev/Byrgenwerth-Labs/hard-hitter-japan-decomp) shows these.
 
 <!-- linked:figures -->Linked: 61 of 77 files, 584,252 of 846,932 bytes (68.98%), come out of the linker as they are in the original, with their constants and variables. [`config/linked.csv`](config/linked.csv) says why the others don't yet: a function is open, or variables stand in another order. `python tools/link.py --write` repeats it, after `tools/compare.py`. What this project doesn't have is known to the linker only by its address.
 
@@ -96,13 +96,13 @@ The map and the first line of figures count the code of `src/`: 846,932 of the 1
 
 | What | Functions | Bytes | |
 |---|---|---|---|
-| Libraries that come with the tools: Sony's, the C library, GCC's | 183 | 58,060 | part of every PS2 game |
-| RenderWare, with the libpng and zlib in it | 1608 | 513,612 | Criterion's library |
+| Libraries that come with the tools: Sony's, the C library, GCC's | 121 | 26,324 | part of every PS2 game |
+| RenderWare, with the libpng and zlib in it | 1604 | 512,836 | Criterion's library |
 | Without a name: the space between functions, and small pieces of the libraries |  | 4,616 |  |
 
 The programs for the vector units, 32,432 bytes, are here: 10 files in [`vu/`](vu), in the language of Sony's assembler. `python tools/vu.py check orig/SLPS_200.98 vu` compares them with the original, and all are identical. The figures don't count them.
 
-More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 620 functions 563 match (96,972 bytes), with everything they refer to; 57 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
+More of the program's code is in [`named/`](named), compared by the functions' names alone, because it has no debug info or isn't the studio's: those parts of Sony's libraries, of the C library (newlib) and of GCC's own functions that are solved in one of these projects and have exactly the same instructions here (`named/shared/`). Of its 686 functions 622 match (122,796 bytes), with everything they refer to; 64 still differ. `python tools/named.py` compiles and compares them, and [`config/named.csv`](config/named.csv) lists each with its state. These are first versions; the names of types, members, parameters and of some files are ours. The map doesn't count them; the figures with the libraries do. newlib and GCC's library are other people's work under their own licences: `named/shared/newlib/COPYING.NEWLIB`, `named/shared/newlib/COPYING.GCC` and the heads of the files.
 
 [`config/left_out.csv`](config/left_out.csv) names every function of it.
 
